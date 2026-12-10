@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -128,6 +127,25 @@
             padding-bottom: 10px;
             border-bottom: 1px solid #f0e4e2;
         }
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+        .gallery-item {
+            width: 100%;
+            height: 220px;
+            background-color: #f5e8e6;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid #f0e4e2;
+        }
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
         .info-list {
             list-style: none;
         }
@@ -184,8 +202,11 @@
             color: var(--text-muted);
         }
         @media (max-width: 480px) {
-            .features {
+            .features, .gallery-grid {
                 grid-template-columns: 1fr;
+            }
+            .gallery-item {
+                height: 260px;
             }
         }
     </style>
@@ -216,6 +237,21 @@
             <div class="feature-box">
                 <h3>ثبات طويل</h3>
                 <p>يدوم معكِ طوال اليوم</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>صور المنتج</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="IMAGES/1.jpg" alt="AZMÉLOR PARFUMS 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="IMAGES/2.jpg" alt="AZMÉLOR PARFUMS 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="IMAGES/3.jpg" alt="AZMÉLOR PARFUMS 3">
+                </div>
             </div>
         </div>
 
